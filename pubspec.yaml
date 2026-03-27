@@ -1,0 +1,31 @@
+name: nadra_verisys_flutter
+description: A Flutter package for integrating NADRA Verisys API for Pakistani CNIC verification, biometric validation, and KYC compliance. Perfect for fintech, banking, and identity verification apps.
+version: 0.1.2
+homepage: https://github.com/ishaquehassan/nadra_verisys_flutter
+repository: https://github.com/ishaquehassan/nadra_verisys_flutter
+issue_tracker: https://github.com/ishaquehassan/nadra_verisys_flutter/issues
+documentation: https://github.com/ishaquehassan/nadra_verisys_flutter#readme
+
+environment:
+  sdk: ^3.10.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  meta: ^1.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.0
+
+topics:
+  - nadra
+  - verification
+  - kyc
+  - pakistan
+  - cnic
